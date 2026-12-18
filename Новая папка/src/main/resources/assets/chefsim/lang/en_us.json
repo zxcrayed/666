@@ -1,0 +1,23 @@
+{
+ "item.chefsim.hotdog": "Hot Dog",
+ "item.chefsim.fries": "French Fries",
+ "item.chefsim.lemonade": "Lemonade",
+ "item.chefsim.burger": "Burger",
+ "item.chefsim.pizza": "Pizza",
+ "item.chefsim.sandwich": "Sandwich",
+ "item.chefsim.pasta": "Pasta",
+ "item.chefsim.steak": "Steak",
+ "item.chefsim.cream_soup": "Cream Soup",
+ "item.chefsim.sushi": "Sushi",
+ "item.chefsim.lobster": "Lobster",
+ "item.chefsim.duck": "Duck Confit",
+ "item.chefsim.tiramisu": "Tiramisu",
+ "item.chefsim.wagyu": "Wagyu Beef",
+ "item.chefsim.truffle": "Truffle Pasta",
+ "item.chefsim.gold_dessert": "Golden Dessert",
+ "block.chefsim.cash_register": "Cash Register",
+ "block.chefsim.cooking_station": "Cooking Station",
+ "entity.chefsim.customer": "Customer",
+ "entity.chefsim.tolyan": "Tolyan",
+ "item.chefsim.tolyan_spawn_egg": "Tolyan Spawn Egg"
+}

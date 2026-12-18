@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "chefsim:block/cooking_station"
+  },
+  "facing=east": {
+   "model": "chefsim:block/cooking_station",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "chefsim:block/cooking_station",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "chefsim:block/cooking_station",
+   "y": 270
+  }
+ }
+}

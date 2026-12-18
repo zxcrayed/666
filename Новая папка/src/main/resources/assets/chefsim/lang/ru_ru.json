@@ -1,0 +1,23 @@
+{
+ "item.chefsim.hotdog": "Хот-дог",
+ "item.chefsim.fries": "Картошка фри",
+ "item.chefsim.lemonade": "Лимонад",
+ "item.chefsim.burger": "Бургер",
+ "item.chefsim.pizza": "Пицца",
+ "item.chefsim.sandwich": "Сэндвич",
+ "item.chefsim.pasta": "Паста",
+ "item.chefsim.steak": "Стейк",
+ "item.chefsim.cream_soup": "Крем-суп",
+ "item.chefsim.sushi": "Суши",
+ "item.chefsim.lobster": "Лобстер",
+ "item.chefsim.duck": "Утка конфи",
+ "item.chefsim.tiramisu": "Тирамису",
+ "item.chefsim.wagyu": "Мраморная говядина",
+ "item.chefsim.truffle": "Паста с трюфелем",
+ "item.chefsim.gold_dessert": "Золотой десерт",
+ "block.chefsim.cash_register": "Кассовый аппарат",
+ "block.chefsim.cooking_station": "Кухонная станция",
+ "entity.chefsim.customer": "Клиент",
+ "entity.chefsim.tolyan": "Толян",
+ "item.chefsim.tolyan_spawn_egg": "Яйцо призыва: Толян"
+}

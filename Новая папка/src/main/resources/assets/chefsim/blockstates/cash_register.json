@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "chefsim:block/cash_register"
+  },
+  "facing=east": {
+   "model": "chefsim:block/cash_register",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "chefsim:block/cash_register",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "chefsim:block/cash_register",
+   "y": 270
+  }
+ }
+}
